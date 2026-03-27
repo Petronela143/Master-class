@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>She Can Skills UG - Master Class</title>
+    <style>
+        :root {
+            --brand-pink: #ff477e; 
+            --brand-purple: #7b2cbf;
+            --brand-purple-dark: #3c096c; 
+            --text-white: #ffffff;
+            --accent-gold: #ffd700;
+        }
+
+        body {
+            /* Full page background using 9.jpg */
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('9.jpg') center/cover no-repeat;
+            background-attachment: fixed;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        .flyer {
+            width: 500px;
+            background: rgba(60, 9, 108, 0.85); 
+            backdrop-filter: blur(12px); 
+            box-shadow: 0 25px 50px rgba(0,0,0,0.8);
+            display: flex;
+            flex-direction: column;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--text-white);
+        }
+
+        .top-bar {
+            display: flex;
+            align-items: center;
+            padding: 20px 25px;
+            background: #ffffff;
+        }
+
+        .logo-container {
+            width: 55px;
+            height: 55px;
+            margin-right: 15px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+
+        .company-name {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--brand-purple);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero {
+            height: 260px;
+            background: linear-gradient(to bottom, transparent, rgba(60, 9, 108, 1)), url('9.jpg') center/cover;
+            border-bottom: 2px solid var(--brand-pink);
+        }
+
+        .main-content {
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .main-content h2 {
+            color: var(--brand-pink);
+            font-size: 34px;
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: 900;
+        }
+
+        .tagline {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #dcdde1;
+        }
+
+        .info-row {
+            margin: 25px 0;
+        }
+
+        .info-row b {
+            color: var(--brand-pink);
+            display: block;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+        }
+
+        .info-text {
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        .promo-badge {
+            background: var(--accent-gold);
+            color: #1a1a1a;
+            padding: 18px 25px;
+            font-weight: 900;
+            display: inline-block;
+            margin-top: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .contacts-section {
+            background: rgba(0,0,0,0.4);
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .contact-info {
+            font-size: 15px;
+            line-height: 2.2;
+        }
+
+        .contact-link {
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 1px dashed var(--accent-gold);
+        }
+
+        .footer {
+            background: #000000;
+            padding: 15px;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+     
+    <div class="flyer">
+        <div class="top-bar">
+            <div class="logo-container">
+                <img src="logo.jpg" alt="Logo" style="width:100%; height:100%; object-fit:contain;">
+            </div>
+            <div class="company-name">She Can Skills UG</div>
+        </div>
+
+        <div class="hero"></div>
+
+        <div class="main-content">
+            <h2>Premium Quality</h2>
+            <p class="tagline">Don't miss out, girlies! ✨</p>
+            
+            <div class="info-row">
+                <b>The Event</b>
+                <div class="info-text">Skills Master Class</div>
+            </div>
+
+            <div class="info-row">
+                <b>Date & Time</b>
+                <div class="info-text">Saturday, 11th April 2026 | 12:00 PM</div>
+            </div>
+
+            <div class="info-row">
+                <b>Venue</b>
+                <div class="info-text">Kamwokya City Grounds</div>
+            </div>
+
+            <div class="promo-badge">
+                LEARN TO DO YOUR OWN MAKE-UP<br>
+                <span style="font-size: 24px;">ONLY UGX 15,000</span>
+            </div>
+        </div>
+
+        <div class="contacts-section">
+            <div style="color: var(--brand-pink); font-size: 12px; font-weight: 800; margin-bottom: 15px; letter-spacing: 2px;">CONTACT & INQUIRIES</div>
+            <div class="contact-info">
+                📞 +256 761 681 348 | +256 753 503 946<br>
+                📞 +256 705 872 666<br>
+           📱 TikTok: <a href="https://www.tiktok.com/@she.can.skillsug" class="contact-link">@she.can.skillsug</a>
+            </div> </div>
+        </div>
+    </div>
+
+</body>
+</html>
